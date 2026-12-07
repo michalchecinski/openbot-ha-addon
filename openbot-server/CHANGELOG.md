@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.16
+
+- Update OpenBot to 0.86.0.
+
 ## 0.1.15
 
 - Update OpenBot to 0.85.0.
