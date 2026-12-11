@@ -1,6 +1,6 @@
 # Pinned on purpose. The "Update OpenBot" workflow opens a PR within minutes of a
 # new OpenBot release; Dependabot is the daily fallback.
-FROM ghcr.io/nightly-labs/openbot:v0.86.1
+FROM ghcr.io/nightly-labs/openbot:v0.88.0
 
 # The upstream image runs as UID 1000, but Home Assistant mounts /data as root.
 # Start as root, fix ownership, then drop to the openbot user in run.sh.
